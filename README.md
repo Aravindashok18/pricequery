@@ -1,5 +1,7 @@
 # PriceQuery
 
+**Live demo:** https://aravindashok18.github.io/pricequery/ runs the real guard and read-only executor in your browser (Pyodide) on the synthetic demo database, with the SQL recorded from the Llama 3.1 8B evaluation run. No model is called.
+
 Ask questions about scraped price data in plain English. A LangChain prompt gives an LLM the database
 schema and a few worked examples and gets a SQL query back. Every query is checked and run on a read-only
 connection with a row cap, and if the database rejects it the error goes back to the model once for a fix.
